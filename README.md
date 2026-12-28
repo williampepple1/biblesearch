@@ -13,8 +13,11 @@ The app ships with the **Berean Standard Bible (BSB)**, which is in the public d
 ```bash
 npm install
 npm run build:bible
+npm run build:icons
 npm run dev
 ```
+
+The app is a Progressive Web App. After it loads over HTTPS or localhost, you can install it from the browser or with the **Install app** button when the browser offers it.
 
 Open [http://localhost:3000](http://localhost:3000).
 

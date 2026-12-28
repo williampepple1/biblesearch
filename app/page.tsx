@@ -1,4 +1,5 @@
 import { Suspense } from "react";
+import { PwaControls } from "@/components/PwaControls";
 import { SearchForm, SearchFormFallback } from "@/components/SearchForm";
 import {
   SearchResults,
@@ -20,6 +21,7 @@ export default function Home({ searchParams }: PageProps<"/">) {
             Search a word and every reference comes back, from Genesis through
             Revelation, in the order they appear.
           </p>
+          <PwaControls />
         </div>
       </header>
 

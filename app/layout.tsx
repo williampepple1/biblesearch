@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Fraunces, Outfit, Source_Serif_4 } from "next/font/google";
 import "./globals.css";
 
@@ -21,6 +21,25 @@ export const metadata: Metadata = {
   title: "Every Verse — Bible word search",
   description:
     "Search a word and see every Bible verse that uses it, with references in canonical order.",
+  applicationName: "Every Verse",
+  appleWebApp: {
+    capable: true,
+    title: "Every Verse",
+    statusBarStyle: "black-translucent",
+  },
+  icons: {
+    icon: [
+      { url: "/icons/icon-192.png", sizes: "192x192", type: "image/png" },
+      { url: "/icons/icon-512.png", sizes: "512x512", type: "image/png" },
+    ],
+    apple: [{ url: "/icons/apple-touch-icon.png", sizes: "180x180" }],
+  },
+};
+
+export const viewport: Viewport = {
+  themeColor: "#14241f",
+  width: "device-width",
+  initialScale: 1,
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
